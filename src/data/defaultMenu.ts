@@ -1,0 +1,92 @@
+import { MenuItem, RestaurantConfig } from '../types';
+
+export const DEFAULT_CONFIG: RestaurantConfig = {
+  restaurantName: 'আমার রেস্টুরেন্ট',
+  tagline: 'অনলাইন মেনু ও হোম ডেলিভারি',
+  whatsappNumber: '8801812243263',
+  driveFolderUrl: 'https://drive.google.com/drive/folders/1XdaIEnayKGiypMnvtayt2jkenKXZ_5q9?usp=drive_link',
+  adminPassword: '1234',
+};
+
+export const INITIAL_MENU: MenuItem[] = [
+  {
+    id: '1',
+    name: 'স্পেশাল কাচ্চি বিরিয়ানি',
+    price: 320,
+    description: 'খাসির নরম মাংস, সুগন্ধি বাসমতী চাল, আলু ও বোরহানি সহযোগে ঐতিহ্যবাহী স্বাদ।',
+    category: 'বিরিয়ানি',
+    image: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '2',
+    name: 'চিকেন দম বিরিয়ানি',
+    price: 240,
+    description: 'দারুণ মসলায় জারিত রসালো চিকেন ও পোলাও চালের পারফেক্ট দম বিরিয়ানি।',
+    category: 'বিরিয়ানি',
+    image: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '3',
+    name: 'বিফ কালা ভুনা',
+    price: 280,
+    description: 'চট্টগ্রামের ঐতিহ্যবাহী খাঁটি মসলায় কড়া ভাজা নরম গরুর মাংসের কালা ভুনা।',
+    category: 'মাংস',
+    image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '4',
+    name: 'সর্ষে ইলিশ',
+    price: 350,
+    description: 'পদ্মার খাঁটি তাজা ইলিশ মাছ খাঁটি সর্ষে বাটা ও কাঁচা মরিচের ঝাঁঝে রান্না।',
+    category: 'মাছ',
+    image: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '5',
+    name: 'ভুনা খিচুড়ি ও ডিম',
+    price: 160,
+    description: 'ঘিয়ে ভাজা মুগ ডাল ও সুগন্ধি চালের নরম খিচুড়ি সাথে স্পেশাল ডিম ভুনা ও আচার।',
+    category: 'ভাত',
+    image: 'https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '6',
+    name: 'মোরগ পোলাও',
+    price: 260,
+    description: 'দেশি স্বাদের রসালো মোরগের রোস্ট ও ঘি মাখা ঝরঝরে সুবাসিত চিনিগুঁড়া পোলাও।',
+    category: 'ভাত',
+    image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '7',
+    name: 'ক্রিস্পি চিকেন বার্গার',
+    price: 190,
+    description: 'মুচমুচে ফ্রায়েড চিকেন প্যাটি, চিজি মেয়োনিজ, লেটুস ও নরম তিলের বান।',
+    category: 'ফাস্টফুড',
+    image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '8',
+    name: 'রয়েল ফালুদা',
+    price: 150,
+    description: 'ঘন দুধ, সেমাই, তাজা ফল, জেলি, সাবুদানার সাথে এক স্কুপ কুলফি আইসক্রিম।',
+    category: 'পানীয়',
+    image: 'https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '9',
+    name: 'ঐতিহ্যবাহী বোরহানি',
+    price: 60,
+    description: 'পুদিনা, ধনেপাতা ও বিশেষ মশলায় প্রস্তুত করা হজমকারক সুস্বাদু টক-মিষ্টি বোরহানি।',
+    category: 'পানীয়',
+    image: 'https://images.unsplash.com/photo-1546173159-315724a31696?w=800&auto=format&fit=crop&q=80',
+  },
+  {
+    id: '10',
+    name: 'শাহী ফিরনি',
+    price: 80,
+    description: 'মাটির পাত্রে জমানো জাফরান, পেস্তা বাদাম ও কিসমিস দেওয়া সুস্বাদু শাহী ফিরনি।',
+    category: 'অন্যান্য',
+    image: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop&q=80',
+  },
+];

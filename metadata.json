@@ -1,0 +1,6 @@
+{
+  "name": "আমার রেস্টুরেন্ট",
+  "description": "অনলাইন রেস্টুরেন্ট মেনু ও WhatsApp অর্ডার সিস্টেম",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
